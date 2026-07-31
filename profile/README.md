@@ -1,7 +1,6 @@
 # جمهور — Jomhoor
 
-[Jomhoor](https://jomhoor.org) is a digital democracy platform enabling secure identity verification and voting for Iranians, powered by NFC document scanning and zero-knowledge proofs.
-
+[Jomhoor](https://jomhoor.org) is a digital democracy platform enabling secure identity verification and voting for Iranians, powered by NFC document scanning and zero-knowledge proofs. It supports Iranian national smart cards as well as ICAO-compliant passports.
 ---
 
 ## Live Platforms
